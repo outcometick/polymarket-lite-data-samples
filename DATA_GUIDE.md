@@ -65,6 +65,8 @@ The `twap30s` stream no longer decides any market's outcome; it was collected an
 
 Note: book state at time t = the token's latest snapshot with recv_ms <= t.
 
+Archival rate (disclosed): snapshots are kept at most 1 per token per 1000ms (keep-first within each window) **through 2026-11-26**, and are **unthrottled from 2026-11-28** — every snapshot the venue pushed is archived. 2026-11-27 is a mixed day: throttled until the collector restart that day, unthrottled after it, so its file can hold snapshots less than 1000ms apart. The venue pushes snapshots on trading activity, not on a timer, so the interval between two snapshots is uneven and can reach tens of seconds on a quiet market.
+
 ## <SERIES>-last_trade_price-<date>.jsonl.gz — trade prints
 
 Trades exactly as the venue's WebSocket broadcast them: stored unthrottled and never sampled, but not reconciled against on-chain fills.

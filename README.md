@@ -1,11 +1,11 @@
 # Polymarket Crypto Up/Down Market Data — Lite Edition · Free Sample
 
 [Polymarket historical data](https://outcometick.com/polymarket-historical-data) for the crypto Up/Down markets, collected 24/7 by [OutcomeTick](https://outcometick.com). This repository hosts a **free sample** of the
-lite edition: one real, unmodified UTC day (2026-10-18), laid out exactly as the delivered archive, so code
+lite edition: one real, unmodified UTC day (2026-11-30), laid out exactly as the delivered archive, so code
 written against the sample runs unchanged on the full data.
 
 > **中文：** 本仓库是 [OutcomeTick](https://outcometick.com/zh) 采集的[Polymarket 历史数据](https://outcometick.com/zh/polymarket-historical-data)（加密 Up/Down 市场）lite 版的**免费样本**：一个真实、未经修改的
-> UTC 日（2026-10-18），目录结构与正式交付的数据完全一致，针对样本写的代码可以原样用在正式数据上。
+> UTC 日（2026-11-30），目录结构与正式交付的数据完全一致，针对样本写的代码可以原样用在正式数据上。
 
 ## Download / 下载
 
@@ -32,11 +32,11 @@ Field reference: [DATA_GUIDE.md](DATA_GUIDE.md) · 中文字段说明：[数据�
 
 | path | rows |
 |---|---|
-| `data/chainlink/daily/prices/BTCUSD/BTCUSD-prices-2026-10-18.csv.gz` | 85,339 |
-| `data/chainlink-twap-60s/daily/prices/BTCUSD/BTCUSD-twap60s-prices-2026-10-18.csv.gz` | 85,339 |
-| `data/polymarket/daily/markets/BTC-5m/BTC-5m-markets-2026-10-18.jsonl.gz` | 292 |
-| `data/polymarket/daily/book/BTC-5m/BTC-5m-book-2026-10-18.jsonl.gz` | 132,930 |
-| `data/polymarket/daily/last_trade_price/BTC-5m/BTC-5m-last_trade_price-2026-10-18.jsonl.gz` | 386,998 |
+| `data/chainlink/daily/prices/BTCUSD/BTCUSD-prices-2026-11-30.csv.gz` | 86,400 |
+| `data/chainlink-twap-60s/daily/prices/BTCUSD/BTCUSD-twap60s-prices-2026-11-30.csv.gz` | 86,400 |
+| `data/polymarket/daily/markets/BTC-5m/BTC-5m-markets-2026-11-30.jsonl.gz` | 292 |
+| `data/polymarket/daily/book/BTC-5m/BTC-5m-book-2026-11-30.jsonl.gz` | 894,100 |
+| `data/polymarket/daily/last_trade_price/BTC-5m/BTC-5m-last_trade_price-2026-11-30.jsonl.gz` | 447,132 |
 
 ## Learn more / 了解更多
 
